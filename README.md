@@ -1,15 +1,12 @@
 # monarch-money-remote-mcp
 
-> **Status: self-hosted mirror of the official connector.** Monarch's official
-> [MCP connector](https://help.monarch.com/hc/en-us/articles/50207234679956-Monarch-MCP-Connector)
-> (`https://api.monarch.com/mcp`) shipped in June 2026, paused on June 29, and
-> relaunched on 2026-10-21. This service mirrors its 42-tool contract (same
-> names, arguments, and semantics, verified against the live `tools/list` on
-> 2026-10-24) over Monarch's private GraphQL API. Reasons to keep running it:
-> Custom GPT Actions (the official one is OAuth-only), accounts synced through
-> Finicity (excluded from the official one), and no weekly usage cap. Every
-> data tool accepts the official `intent` / `intent_description` arguments; here
-> they are optional and not forwarded anywhere.
+> **Status: archived.** Use the official [Monarch MCP](https://help.monarch.com/hc/en-us/articles/50207234679956-Monarch-MCP-Connector) now.
+> This was originally published as a reference / starting point
+> while I waited for (a) Monarch Money to ship an official API and (b) the
+> v2 release of the [`monarchmoney`](https://www.npmjs.com/package/monarchmoney)
+> TypeScript SDK. It later mirrored the official connector's 42-tool contract
+> (as of October 2026). The repo is archived now that the official connector
+> covers more than this one does.
 
 Single-tenant Cloud Run service that exposes a Monarch Money account to
 **Claude Custom Connector** (MCP over Streamable HTTP), **ChatGPT
